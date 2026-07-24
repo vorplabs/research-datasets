@@ -4,13 +4,13 @@
   "canonicalCatalog": "https://vorplabs.com/research",
   "repository": "https://github.com/vorplabs/research-datasets",
   "license": "CC BY 4.0",
-  "latestReleasedOn": "2026-07-23",
+  "latestReleasedOn": "2026-07-24",
   "datasetCount": 17,
   "files": [
     {
       "path": "CITATION.cff",
       "bytes": 495,
-      "sha256": "cfe14d22be30dd247d04103ce1c7521e534f46b9b4a41f70ac59d5b27a168e59"
+      "sha256": "f6f0556d1f343466a423e62f2074853f9992f7123b15ff63f758f247afad1a54"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -288,9 +288,19 @@
       "sha256": "626abd9074f350e3f21854149f077ad9432a8c3291cc695600253d99040a8a7b"
     },
     {
+      "path": "datasets/government-ai-readiness-comparison/2026.07.23/government-ai-readiness-comparison.csv",
+      "bytes": 3343,
+      "sha256": "2935247a9713733690de227a8175c282bc9e9691207210cb75cd0ef7c98fa98c"
+    },
+    {
+      "path": "datasets/government-ai-readiness-comparison/2026.07.23/government-ai-readiness-comparison.json",
+      "bytes": 13946,
+      "sha256": "38cee90a3d178ba88e3fdfcd36eb0d3b287106f30d1b12c4d57accf3f94481d5"
+    },
+    {
       "path": "datasets/government-ai-readiness-comparison/manifest.json",
-      "bytes": 2711,
-      "sha256": "d50b7227c1b063ae1bbf5672407c48d1d48068675a1ee7531a751df94a5a3102"
+      "bytes": 3472,
+      "sha256": "7ca4a797e99e15db9bd5116721db4817c182333a852babdc6698e14e2e28b1af"
     },
     {
       "path": "datasets/government-ai-readiness/2026.07.20/government-ai-readiness.csv",
@@ -313,14 +323,24 @@
       "sha256": "bbc512e782c03a2b4c4fbe73865533f3323a1ad5804220afc45a135bcaa06dad"
     },
     {
+      "path": "datasets/government-ai-readiness/2026.07.23/government-ai-readiness.csv",
+      "bytes": 2411,
+      "sha256": "7e4d95a503dbd54879dbefb9de65ea40f50d133cb1b39c4aa65b9e485b53d8a2"
+    },
+    {
+      "path": "datasets/government-ai-readiness/2026.07.23/government-ai-readiness.json",
+      "bytes": 69881,
+      "sha256": "e88ed1a75ca6c50d46a1dbfab66a4e01750f006c7772af901eda8269716d7a42"
+    },
+    {
       "path": "datasets/government-ai-readiness/manifest.json",
-      "bytes": 2495,
-      "sha256": "c9564fbc887e86fea033c7d3c6690dd4781f58bfea8274ea1f1b48437f496720"
+      "bytes": 3210,
+      "sha256": "b69fb878bfa9926e4c6d9ffb83f566987f5f8090c54430be8a4e4ea0a7c35698"
     },
     {
       "path": "datasets/index.json",
       "bytes": 6537,
-      "sha256": "b930bfc477893680edcfac931c00749306fce31737713f4a3cfe792b33ef7dea"
+      "sha256": "ed6716e24cb2e1b94643d8ac407c36e3ca4437284a982939977461fae30793f5"
     },
     {
       "path": "datasets/media-rights-provenance/2026.07.14/media-rights-provenance.csv",
@@ -423,9 +443,19 @@
       "sha256": "5b87ef462a6b77322c94ab3d194f8f58cad397e2d0f9b2c9fa7b441a80cd65a8"
     },
     {
+      "path": "datasets/security-framework-changes/2026.07.24/security-framework-changes.csv",
+      "bytes": 20144,
+      "sha256": "56fe7f756aafe7d3e1d16831648a41c0fc44d48e06928a437d5a0766cfd29a1a"
+    },
+    {
+      "path": "datasets/security-framework-changes/2026.07.24/security-framework-changes.json",
+      "bytes": 26428,
+      "sha256": "0a2a9e9cd81636a9e199f3e64f3c3ad656602473767c85b1c2b356108730634c"
+    },
+    {
       "path": "datasets/security-framework-changes/manifest.json",
-      "bytes": 2569,
-      "sha256": "a367e7798aba60c90b9dc2f5c909e13f555316a920d22583124a8bfa42071348"
+      "bytes": 3299,
+      "sha256": "fa3cd55273eb69c8ee3e636b36afc73ee509deeca9d51bba3412e35177b7803a"
     },
     {
       "path": "datasets/state-ag-ai-enforcement/2026.07.18/state-ag-ai-enforcement.csv",
@@ -520,7 +550,7 @@
     {
       "path": "README.md",
       "bytes": 3968,
-      "sha256": "01fd315f562600033d19e33b7c5624b9cf4efa1102c29b89cb71c677896cf058"
+      "sha256": "6cffdeeedfb03cc458c53fa0eabe306bb4415e46f1b33cba2076abe4a6abcb55"
     },
     {
       "path": "SECURITY.md",

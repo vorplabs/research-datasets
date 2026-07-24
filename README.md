@@ -8,9 +8,9 @@ Every immutable release includes JSON and CSV files. Its manifest records the ve
 
 | Dataset | Version | As of | Records | Source |
 |---|---:|---:|---:|---|
-| Government AI Readiness Tracker | 2026.07.21 | 2026-07-20 | 8 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/government-ai-readiness) |
-| US state and European government AI readiness comparison | 2026.07.21 | 2026-07-20 | 20 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/government-ai-readiness/us-eu-comparison) |
-| Security Framework Change Dataset | 2026.07.17 | 2026-07-15 | 18 | [Canonical page](https://vorplabs.com/security-framework-changes) |
+| Government AI Readiness Tracker | 2026.07.23 | 2026-07-23 | 8 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/government-ai-readiness) |
+| US state and European government AI readiness comparison | 2026.07.23 | 2026-07-23 | 20 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/government-ai-readiness/us-eu-comparison) |
+| Security Framework Change Dataset | 2026.07.24 | 2026-07-24 | 30 | [Canonical page](https://vorplabs.com/security-framework-changes) |
 | E-Invoicing Mandate Phase Dataset | 2026.07.17 | 2026-07-15 | 15 | [Canonical page](https://vorplabs.com/e-invoicing-mandates) |
 | US Federal AI Enforcement Tracker | 2026.07.19 | 2026-07-18 | 42 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/federal-enforcement) |
 | AI Hallucination Court Sanctions Tracker | 2026.07.20 | 2026-07-19 | 10 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/ai-hallucination-sanctions) |

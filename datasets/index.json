@@ -5,9 +5,9 @@
       "title": "Government AI Readiness Tracker",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/government-ai-readiness",
       "manifest": "/datasets/government-ai-readiness/manifest.json",
-      "latestVersion": "2026.07.21",
-      "releasedOn": "2026-07-21",
-      "asOf": "2026-07-20",
+      "latestVersion": "2026.07.23",
+      "releasedOn": "2026-07-23",
+      "asOf": "2026-07-23",
       "records": 8
     },
     {
@@ -15,9 +15,9 @@
       "title": "US state and European government AI readiness comparison",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/government-ai-readiness/us-eu-comparison",
       "manifest": "/datasets/government-ai-readiness-comparison/manifest.json",
-      "latestVersion": "2026.07.21",
-      "releasedOn": "2026-07-21",
-      "asOf": "2026-07-20",
+      "latestVersion": "2026.07.23",
+      "releasedOn": "2026-07-23",
+      "asOf": "2026-07-23",
       "records": 20
     },
     {
@@ -25,10 +25,10 @@
       "title": "Security Framework Change Dataset",
       "canonicalPage": "https://vorplabs.com/security-framework-changes",
       "manifest": "/datasets/security-framework-changes/manifest.json",
-      "latestVersion": "2026.07.17",
-      "releasedOn": "2026-07-17",
-      "asOf": "2026-07-15",
-      "records": 18
+      "latestVersion": "2026.07.24",
+      "releasedOn": "2026-07-24",
+      "asOf": "2026-07-24",
+      "records": 30
     },
     {
       "dataset": "einvoicing-mandates",

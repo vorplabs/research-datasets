@@ -4,30 +4,52 @@
   "canonicalPage": "https://vorplabs.com/security-framework-changes",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, Security Framework Change Tracker (data through 2026-07-15), https://vorplabs.com/security-framework-changes",
+  "citation": "Vorp Labs, Security Framework Change Tracker (data through 2026-07-24), https://vorplabs.com/security-framework-changes",
   "latest": {
-    "version": "2026.07.17",
-    "releasedOn": "2026-07-17",
-    "asOf": "2026-07-15",
+    "version": "2026.07.24",
+    "releasedOn": "2026-07-24",
+    "asOf": "2026-07-24",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/security-framework-changes/2026.07.17/security-framework-changes.json",
-        "bytes": 16532,
-        "sha256": "5b87ef462a6b77322c94ab3d194f8f58cad397e2d0f9b2c9fa7b441a80cd65a8",
-        "records": 18
+        "path": "/datasets/security-framework-changes/2026.07.24/security-framework-changes.json",
+        "bytes": 26428,
+        "sha256": "0a2a9e9cd81636a9e199f3e64f3c3ad656602473767c85b1c2b356108730634c",
+        "records": 30
       },
       {
         "format": "csv",
-        "path": "/datasets/security-framework-changes/2026.07.17/security-framework-changes.csv",
-        "bytes": 12476,
-        "sha256": "831b052a43fe408ddeb19181ce5098a5eba859576dd0eb6e748801292a413fe6",
-        "records": 18
+        "path": "/datasets/security-framework-changes/2026.07.24/security-framework-changes.csv",
+        "bytes": 20144,
+        "sha256": "56fe7f756aafe7d3e1d16831648a41c0fc44d48e06928a437d5a0766cfd29a1a",
+        "records": 30
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.07.24",
+      "releasedOn": "2026-07-24",
+      "asOf": "2026-07-24",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/security-framework-changes/2026.07.24/security-framework-changes.json",
+          "bytes": 26428,
+          "sha256": "0a2a9e9cd81636a9e199f3e64f3c3ad656602473767c85b1c2b356108730634c",
+          "records": 30
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/security-framework-changes/2026.07.24/security-framework-changes.csv",
+          "bytes": 20144,
+          "sha256": "56fe7f756aafe7d3e1d16831648a41c0fc44d48e06928a437d5a0766cfd29a1a",
+          "records": 30
+        }
+      ]
+    },
     {
       "version": "2026.07.17",
       "releasedOn": "2026-07-17",
