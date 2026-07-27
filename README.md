@@ -10,7 +10,7 @@ Every immutable release includes JSON and CSV files. Its manifest records the ve
 |---|---:|---:|---:|---|
 | Government AI Readiness Tracker | 2026.07.23 | 2026-07-23 | 8 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/government-ai-readiness) |
 | US state and European government AI readiness comparison | 2026.07.23 | 2026-07-23 | 20 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/government-ai-readiness/us-eu-comparison) |
-| Security Framework Change Dataset | 2026.07.24 | 2026-07-24 | 30 | [Canonical page](https://vorplabs.com/security-framework-changes) |
+| Security Framework Change Dataset | 2026.07.26 | 2026-07-24 | 33 | [Canonical page](https://vorplabs.com/security-framework-changes) |
 | E-Invoicing Mandate Phase Dataset | 2026.07.17 | 2026-07-15 | 15 | [Canonical page](https://vorplabs.com/e-invoicing-mandates) |
 | US Federal AI Enforcement Tracker | 2026.07.19 | 2026-07-18 | 42 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/federal-enforcement) |
 | AI Hallucination Court Sanctions Tracker | 2026.07.20 | 2026-07-19 | 10 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/ai-hallucination-sanctions) |
@@ -19,7 +19,7 @@ Every immutable release includes JSON and CSV files. Its manifest records the ve
 | AI Company Security Incident Ledger | 2026.07.17 | 2026-07-10 | 19 | [Canonical page](https://vorplabs.com/ai-threat-monitoring/security-incidents) |
 | Deepfake & AI Impersonation Law Tracker | 2026.07.23 | 2026-07-22 | 44 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/deepfake-laws) |
 | AI Model Deprecation Tracker | 2026.07.17 | 2026-07-15 | 48 | [Canonical page](https://vorplabs.com/models/deprecations) |
-| Frontier AI Safety Framework Comparison Dataset | 2026.07.17 | 2026-07-12 | 12 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/frontier-ai-framework-comparison) |
+| Frontier AI Safety Framework Comparison Dataset | 2026.07.26 | 2026-07-12 | 12 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/frontier-ai-framework-comparison) |
 | US AI Law Change Dataset | 2026.07.18 | 2026-07-17 | 12 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/us-ai-law-change-dataset) |
 | AI Media Rights, Consent & Provenance Registry | 2026.07.17 | 2026-07-15 | 15 | [Canonical page](https://vorplabs.com/models/media-rights) |
 | US Public-Sector AI Procurement Clause and Policy Inventory | 2026.07.23 | 2026-07-23 | 23 | [Canonical page](https://vorplabs.com/ai-regulatory-updates/us-ai-procurement) |

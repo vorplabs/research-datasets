@@ -6,28 +6,50 @@
   "licenseLabel": "CC BY 4.0",
   "citation": "Vorp Labs, Security Framework Change Tracker (data through 2026-07-24), https://vorplabs.com/security-framework-changes",
   "latest": {
-    "version": "2026.07.24",
-    "releasedOn": "2026-07-24",
+    "version": "2026.07.26",
+    "releasedOn": "2026-07-26",
     "asOf": "2026-07-24",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/security-framework-changes/2026.07.24/security-framework-changes.json",
-        "bytes": 26428,
-        "sha256": "0a2a9e9cd81636a9e199f3e64f3c3ad656602473767c85b1c2b356108730634c",
-        "records": 30
+        "path": "/datasets/security-framework-changes/2026.07.26/security-framework-changes.json",
+        "bytes": 29526,
+        "sha256": "bf324e6bf6e339a51f62c1191c5e4a6c84844ff342cd4a8ca42e3a024b2c6aa6",
+        "records": 33
       },
       {
         "format": "csv",
-        "path": "/datasets/security-framework-changes/2026.07.24/security-framework-changes.csv",
-        "bytes": 20144,
-        "sha256": "56fe7f756aafe7d3e1d16831648a41c0fc44d48e06928a437d5a0766cfd29a1a",
-        "records": 30
+        "path": "/datasets/security-framework-changes/2026.07.26/security-framework-changes.csv",
+        "bytes": 22666,
+        "sha256": "025644ec0d056ef6c26f283c6ff15d2930829745fc19e2edf46a1efadf1fcc7c",
+        "records": 33
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.07.26",
+      "releasedOn": "2026-07-26",
+      "asOf": "2026-07-24",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/security-framework-changes/2026.07.26/security-framework-changes.json",
+          "bytes": 29526,
+          "sha256": "bf324e6bf6e339a51f62c1191c5e4a6c84844ff342cd4a8ca42e3a024b2c6aa6",
+          "records": 33
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/security-framework-changes/2026.07.26/security-framework-changes.csv",
+          "bytes": 22666,
+          "sha256": "025644ec0d056ef6c26f283c6ff15d2930829745fc19e2edf46a1efadf1fcc7c",
+          "records": 33
+        }
+      ]
+    },
     {
       "version": "2026.07.24",
       "releasedOn": "2026-07-24",

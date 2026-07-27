@@ -6,28 +6,50 @@
   "licenseLabel": "CC BY 4.0",
   "citation": "Vorp Labs, Frontier AI Safety Framework Comparison Dataset (data through 2026-07-12), https://vorplabs.com/ai-regulatory-updates/frontier-ai-framework-comparison",
   "latest": {
-    "version": "2026.07.17",
-    "releasedOn": "2026-07-17",
+    "version": "2026.07.26",
+    "releasedOn": "2026-07-26",
     "asOf": "2026-07-12",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/frontier-framework-comparison/2026.07.17/frontier-framework-comparison.json",
-        "bytes": 20595,
-        "sha256": "cd7738e5b5007742e7c7845b8111e5d2b7718f5c5fdd2957baebf5510a5f0bbe",
+        "path": "/datasets/frontier-framework-comparison/2026.07.26/frontier-framework-comparison.json",
+        "bytes": 21135,
+        "sha256": "fe16302f3bc86a3285c198bf7e12f97fa001037c24706d81f25a1e05b98ae061",
         "records": 12
       },
       {
         "format": "csv",
-        "path": "/datasets/frontier-framework-comparison/2026.07.17/frontier-framework-comparison.csv",
-        "bytes": 16305,
-        "sha256": "878d9f81c10b5583b566cccc359f5958900348237ed61bd55bafa0182aa873f5",
+        "path": "/datasets/frontier-framework-comparison/2026.07.26/frontier-framework-comparison.csv",
+        "bytes": 16851,
+        "sha256": "6b976cc4e19e9c00aecc9072280bb43eaf347a49c03521da253560b48acbef89",
         "records": 12
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.07.26",
+      "releasedOn": "2026-07-26",
+      "asOf": "2026-07-12",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/frontier-framework-comparison/2026.07.26/frontier-framework-comparison.json",
+          "bytes": 21135,
+          "sha256": "fe16302f3bc86a3285c198bf7e12f97fa001037c24706d81f25a1e05b98ae061",
+          "records": 12
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/frontier-framework-comparison/2026.07.26/frontier-framework-comparison.csv",
+          "bytes": 16851,
+          "sha256": "6b976cc4e19e9c00aecc9072280bb43eaf347a49c03521da253560b48acbef89",
+          "records": 12
+        }
+      ]
+    },
     {
       "version": "2026.07.17",
       "releasedOn": "2026-07-17",

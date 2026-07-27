@@ -4,13 +4,13 @@
   "canonicalCatalog": "https://vorplabs.com/research",
   "repository": "https://github.com/vorplabs/research-datasets",
   "license": "CC BY 4.0",
-  "latestReleasedOn": "2026-07-24",
+  "latestReleasedOn": "2026-07-26",
   "datasetCount": 17,
   "files": [
     {
       "path": "CITATION.cff",
       "bytes": 495,
-      "sha256": "f6f0556d1f343466a423e62f2074853f9992f7123b15ff63f758f247afad1a54"
+      "sha256": "0b8542cdec340324591d0e508b83732e48050f86a86f07a3632251525ba29525"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -263,9 +263,19 @@
       "sha256": "cd7738e5b5007742e7c7845b8111e5d2b7718f5c5fdd2957baebf5510a5f0bbe"
     },
     {
+      "path": "datasets/frontier-framework-comparison/2026.07.26/frontier-framework-comparison.csv",
+      "bytes": 16851,
+      "sha256": "6b976cc4e19e9c00aecc9072280bb43eaf347a49c03521da253560b48acbef89"
+    },
+    {
+      "path": "datasets/frontier-framework-comparison/2026.07.26/frontier-framework-comparison.json",
+      "bytes": 21135,
+      "sha256": "fe16302f3bc86a3285c198bf7e12f97fa001037c24706d81f25a1e05b98ae061"
+    },
+    {
       "path": "datasets/frontier-framework-comparison/manifest.json",
-      "bytes": 2692,
-      "sha256": "a8fedd5e49ca4553ebb5c1bae1ed382aeec4416445a7674b316c456ca3e79929"
+      "bytes": 3434,
+      "sha256": "4ad6a13257f843aadc6962307015d59673eac66eba2c405081aaedf5482dcb53"
     },
     {
       "path": "datasets/government-ai-readiness-comparison/2026.07.20/government-ai-readiness-comparison.csv",
@@ -340,7 +350,7 @@
     {
       "path": "datasets/index.json",
       "bytes": 6537,
-      "sha256": "ed6716e24cb2e1b94643d8ac407c36e3ca4437284a982939977461fae30793f5"
+      "sha256": "e346617d60aeb86b63fad2ce45fe97ab0c29d67abd6c146e99af0930df71d774"
     },
     {
       "path": "datasets/media-rights-provenance/2026.07.14/media-rights-provenance.csv",
@@ -453,9 +463,19 @@
       "sha256": "0a2a9e9cd81636a9e199f3e64f3c3ad656602473767c85b1c2b356108730634c"
     },
     {
+      "path": "datasets/security-framework-changes/2026.07.26/security-framework-changes.csv",
+      "bytes": 22666,
+      "sha256": "025644ec0d056ef6c26f283c6ff15d2930829745fc19e2edf46a1efadf1fcc7c"
+    },
+    {
+      "path": "datasets/security-framework-changes/2026.07.26/security-framework-changes.json",
+      "bytes": 29526,
+      "sha256": "bf324e6bf6e339a51f62c1191c5e4a6c84844ff342cd4a8ca42e3a024b2c6aa6"
+    },
+    {
       "path": "datasets/security-framework-changes/manifest.json",
-      "bytes": 3299,
-      "sha256": "fa3cd55273eb69c8ee3e636b36afc73ee509deeca9d51bba3412e35177b7803a"
+      "bytes": 4029,
+      "sha256": "3522232815e16f5a78ee55f460012beeaa37d35337281406d1f0507fc04d102b"
     },
     {
       "path": "datasets/state-ag-ai-enforcement/2026.07.18/state-ag-ai-enforcement.csv",
@@ -550,7 +570,7 @@
     {
       "path": "README.md",
       "bytes": 3968,
-      "sha256": "6cffdeeedfb03cc458c53fa0eabe306bb4415e46f1b33cba2076abe4a6abcb55"
+      "sha256": "64d0a580b71a521ade600d7b470e267f13c256ebb0b8d31ebe45c03cf6285db7"
     },
     {
       "path": "SECURITY.md",
