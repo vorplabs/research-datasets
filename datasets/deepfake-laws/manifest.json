@@ -4,30 +4,52 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/deepfake-laws",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, Deepfake & AI Impersonation Law Tracker (as of 2026-07-22), https://vorplabs.com/ai-regulatory-updates/deepfake-laws",
+  "citation": "Vorp Labs, Deepfake & AI Impersonation Law Tracker (as of 2026-07-30), https://vorplabs.com/ai-regulatory-updates/deepfake-laws",
   "latest": {
-    "version": "2026.07.23",
-    "releasedOn": "2026-07-23",
-    "asOf": "2026-07-22",
+    "version": "2026.07.30",
+    "releasedOn": "2026-07-30",
+    "asOf": "2026-07-30",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/deepfake-laws/2026.07.23/deepfake-laws.json",
-        "bytes": 74089,
-        "sha256": "8c980c8cb8f9a8c12bd6dcd86cc4c077e52ab726150e6c4427e7b13aa157a74b",
+        "path": "/datasets/deepfake-laws/2026.07.30/deepfake-laws.json",
+        "bytes": 74711,
+        "sha256": "32ae1e173b48189f2805cc79781c6ea3b8b7835cb85492e6e9af0fce97da197d",
         "records": 44
       },
       {
         "format": "csv",
-        "path": "/datasets/deepfake-laws/2026.07.23/deepfake-laws.csv",
-        "bytes": 37106,
-        "sha256": "f7e7c22bc1ed9dc3b332cfae95e74d15d4d8cab12b4b8eb7b647f129f8c5ced5",
+        "path": "/datasets/deepfake-laws/2026.07.30/deepfake-laws.csv",
+        "bytes": 37161,
+        "sha256": "d8f9ee8aee156eaf3c4e1dd5e4da921be65af68290ed6699fcd995b8188fb173",
         "records": 44
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.07.30",
+      "releasedOn": "2026-07-30",
+      "asOf": "2026-07-30",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/deepfake-laws/2026.07.30/deepfake-laws.json",
+          "bytes": 74711,
+          "sha256": "32ae1e173b48189f2805cc79781c6ea3b8b7835cb85492e6e9af0fce97da197d",
+          "records": 44
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/deepfake-laws/2026.07.30/deepfake-laws.csv",
+          "bytes": 37161,
+          "sha256": "d8f9ee8aee156eaf3c4e1dd5e4da921be65af68290ed6699fcd995b8188fb173",
+          "records": 44
+        }
+      ]
+    },
     {
       "version": "2026.07.23",
       "releasedOn": "2026-07-23",

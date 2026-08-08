@@ -6,28 +6,72 @@
   "licenseLabel": "CC BY 4.0",
   "citation": "Vorp Labs Research, \"US State and European Government AI Readiness Comparison,\" vorplabs.com, 2026.",
   "latest": {
-    "version": "2026.07.23",
-    "releasedOn": "2026-07-23",
-    "asOf": "2026-07-23",
+    "version": "2026.07.30",
+    "releasedOn": "2026-07-30",
+    "asOf": "2026-07-30",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/government-ai-readiness-comparison/2026.07.23/government-ai-readiness-comparison.json",
+        "path": "/datasets/government-ai-readiness-comparison/2026.07.30/government-ai-readiness-comparison.json",
         "bytes": 13946,
-        "sha256": "38cee90a3d178ba88e3fdfcd36eb0d3b287106f30d1b12c4d57accf3f94481d5",
+        "sha256": "d4c581640ed3c91569af0515bb9d0d89a8b20998a344fc016b1f09796108f02e",
         "records": 20
       },
       {
         "format": "csv",
-        "path": "/datasets/government-ai-readiness-comparison/2026.07.23/government-ai-readiness-comparison.csv",
+        "path": "/datasets/government-ai-readiness-comparison/2026.07.30/government-ai-readiness-comparison.csv",
         "bytes": 3343,
-        "sha256": "2935247a9713733690de227a8175c282bc9e9691207210cb75cd0ef7c98fa98c",
+        "sha256": "a3f06672494442794791900758d079e0e9df286fed7481f94307f1ed451199f9",
         "records": 20
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.07.30",
+      "releasedOn": "2026-07-30",
+      "asOf": "2026-07-30",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/government-ai-readiness-comparison/2026.07.30/government-ai-readiness-comparison.json",
+          "bytes": 13946,
+          "sha256": "d4c581640ed3c91569af0515bb9d0d89a8b20998a344fc016b1f09796108f02e",
+          "records": 20
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/government-ai-readiness-comparison/2026.07.30/government-ai-readiness-comparison.csv",
+          "bytes": 3343,
+          "sha256": "a3f06672494442794791900758d079e0e9df286fed7481f94307f1ed451199f9",
+          "records": 20
+        }
+      ]
+    },
+    {
+      "version": "2026.07.27",
+      "releasedOn": "2026-07-27",
+      "asOf": "2026-07-23",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/government-ai-readiness-comparison/2026.07.27/government-ai-readiness-comparison.json",
+          "bytes": 13946,
+          "sha256": "013f58021b26d783c3fa1bdcb494b373aaf0f2da12e6ca9657cb9245c642295e",
+          "records": 20
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/government-ai-readiness-comparison/2026.07.27/government-ai-readiness-comparison.csv",
+          "bytes": 3343,
+          "sha256": "35b02d041fee2860037a3dd8af54ee4196f395b5a28f1a556898f106335a640d",
+          "records": 20
+        }
+      ]
+    },
     {
       "version": "2026.07.23",
       "releasedOn": "2026-07-23",

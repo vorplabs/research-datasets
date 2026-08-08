@@ -1,0 +1,54 @@
+{
+  "dataset": "ai-evaluation-containment",
+  "title": "AI Evaluation-Containment Analysis",
+  "canonicalPage": "https://vorplabs.com/ai-threat-monitoring/evaluation-containment",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseLabel": "CC BY 4.0",
+  "citation": "Vorp Labs, AI Evaluation-Containment Analysis (as of 2026-08-01), https://vorplabs.com/ai-threat-monitoring/evaluation-containment",
+  "latest": {
+    "version": "2026.08.01",
+    "releasedOn": "2026-08-01",
+    "asOf": "2026-08-01",
+    "schemaVersion": 1,
+    "files": [
+      {
+        "format": "json",
+        "path": "/datasets/ai-evaluation-containment/2026.08.01/ai-evaluation-containment.json",
+        "bytes": 26346,
+        "sha256": "8c2ad0562af9186f28dc041efc943be89e12ff59b36417e163f191347ebff25f",
+        "records": 33
+      },
+      {
+        "format": "csv",
+        "path": "/datasets/ai-evaluation-containment/2026.08.01/ai-evaluation-containment.csv",
+        "bytes": 12115,
+        "sha256": "05496c672b5f295900c74b9fd4f0ac54b71c21662f52dd7b150131357e437a91",
+        "records": 33
+      }
+    ]
+  },
+  "releases": [
+    {
+      "version": "2026.08.01",
+      "releasedOn": "2026-08-01",
+      "asOf": "2026-08-01",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/ai-evaluation-containment/2026.08.01/ai-evaluation-containment.json",
+          "bytes": 26346,
+          "sha256": "8c2ad0562af9186f28dc041efc943be89e12ff59b36417e163f191347ebff25f",
+          "records": 33
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/ai-evaluation-containment/2026.08.01/ai-evaluation-containment.csv",
+          "bytes": 12115,
+          "sha256": "05496c672b5f295900c74b9fd4f0ac54b71c21662f52dd7b150131357e437a91",
+          "records": 33
+        }
+      ]
+    }
+  ]
+}

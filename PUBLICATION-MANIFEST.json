@@ -4,13 +4,13 @@
   "canonicalCatalog": "https://vorplabs.com/research",
   "repository": "https://github.com/vorplabs/research-datasets",
   "license": "CC BY 4.0",
-  "latestReleasedOn": "2026-07-26",
-  "datasetCount": 17,
+  "latestReleasedOn": "2026-08-06",
+  "datasetCount": 20,
   "files": [
     {
       "path": "CITATION.cff",
       "bytes": 495,
-      "sha256": "0b8542cdec340324591d0e508b83732e48050f86a86f07a3632251525ba29525"
+      "sha256": "d1539efc3b16ce133622d1684809db460b12857e93ba4b46e3d932f4b3a6635e"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -36,6 +36,21 @@
       "path": "datasets/ai-agent-liability/manifest.json",
       "bytes": 1786,
       "sha256": "fae640b431361670073ee2f6c40697180cb53d311d25a50faf19fcf40d165366"
+    },
+    {
+      "path": "datasets/ai-evaluation-containment/2026.08.01/ai-evaluation-containment.csv",
+      "bytes": 12115,
+      "sha256": "05496c672b5f295900c74b9fd4f0ac54b71c21662f52dd7b150131357e437a91"
+    },
+    {
+      "path": "datasets/ai-evaluation-containment/2026.08.01/ai-evaluation-containment.json",
+      "bytes": 26346,
+      "sha256": "8c2ad0562af9186f28dc041efc943be89e12ff59b36417e163f191347ebff25f"
+    },
+    {
+      "path": "datasets/ai-evaluation-containment/manifest.json",
+      "bytes": 1859,
+      "sha256": "5c4006dbf4c15ba1ed7bccff90c5e85540c74c5e2e898eaa5d99cb47d3c17c56"
     },
     {
       "path": "datasets/ai-hallucination-sanctions/2026.07.19/ai-hallucination-sanctions.csv",
@@ -98,9 +113,29 @@
       "sha256": "2ad831a4eef63f0e58d2eb1c5bf8e5866e1cc78712997abd9bbd408e01ef5152"
     },
     {
+      "path": "datasets/ai-security-incidents/2026.08.01/ai-security-incidents.csv",
+      "bytes": 29125,
+      "sha256": "456f5c2cc0f3e2230967aec5e60b810edf5a57725be4217f9d832dedf33af690"
+    },
+    {
+      "path": "datasets/ai-security-incidents/2026.08.01/ai-security-incidents.json",
+      "bytes": 62862,
+      "sha256": "b9eff0303aed8d2083e9117901f8f51a8847f67a868f1c1e5b6d737cacc219c2"
+    },
+    {
+      "path": "datasets/ai-security-incidents/2026.08.05/ai-security-incidents.csv",
+      "bytes": 31218,
+      "sha256": "ec3c839691886a2fff5d1ceab2f4799e480fc5ffc9b44531d66e66ff7036f0dd"
+    },
+    {
+      "path": "datasets/ai-security-incidents/2026.08.05/ai-security-incidents.json",
+      "bytes": 68629,
+      "sha256": "2b435cadaca01f36f3b30fb6031a227de1ce3c758a82f327d9a243f093185df7"
+    },
+    {
       "path": "datasets/ai-security-incidents/manifest.json",
-      "bytes": 2527,
-      "sha256": "81eb98eab83bf094504a305a5006fc8d3197adad693dbcb881277e4e2b390e07"
+      "bytes": 3947,
+      "sha256": "12345d74e06b13c0e2b67555934ac745e5df0e41f7be4c3cfa26e24094f33952"
     },
     {
       "path": "datasets/ai-threat-monitoring/2026.07.10/ai-threat-monitoring.csv",
@@ -123,9 +158,19 @@
       "sha256": "565071db9b390b75eaf91aef793da7b7406dcea3d87ad049e07995b79bb3c0d2"
     },
     {
+      "path": "datasets/ai-threat-monitoring/2026.08.05/ai-threat-monitoring.csv",
+      "bytes": 18765,
+      "sha256": "fd2faa08d2ce4c236394873ab39f56a698b2b86c6920db4c9d1e81051525138b"
+    },
+    {
+      "path": "datasets/ai-threat-monitoring/2026.08.05/ai-threat-monitoring.json",
+      "bytes": 46348,
+      "sha256": "54be1304223c9b56e76518529fc9dced6e8c5a81ccf79929bc45211f6efc64bd"
+    },
+    {
       "path": "datasets/ai-threat-monitoring/manifest.json",
-      "bytes": 2452,
-      "sha256": "2da9be2d6faee64dbdd283396e40e8b1e9a26176a85420a92a1b8eb3191b8f35"
+      "bytes": 3158,
+      "sha256": "9a25a4d6eb5ede22c758cad6539c8a80c22346cb374f79392248ff06d6cbd7ae"
     },
     {
       "path": "datasets/deepfake-laws/2026.07.10/deepfake-laws.csv",
@@ -168,9 +213,19 @@
       "sha256": "8c980c8cb8f9a8c12bd6dcd86cc4c077e52ab726150e6c4427e7b13aa157a74b"
     },
     {
+      "path": "datasets/deepfake-laws/2026.07.30/deepfake-laws.csv",
+      "bytes": 37161,
+      "sha256": "d8f9ee8aee156eaf3c4e1dd5e4da921be65af68290ed6699fcd995b8188fb173"
+    },
+    {
+      "path": "datasets/deepfake-laws/2026.07.30/deepfake-laws.json",
+      "bytes": 74711,
+      "sha256": "32ae1e173b48189f2805cc79781c6ea3b8b7835cb85492e6e9af0fce97da197d"
+    },
+    {
       "path": "datasets/deepfake-laws/manifest.json",
-      "bytes": 3779,
-      "sha256": "0345aa3f6c30aabc5098e319c0c67dd61594ee8d15467bb2218da01c2689ef30"
+      "bytes": 4457,
+      "sha256": "6a323f0fd20475588760d949dd2db432d3300baeede5980848ddf0af657fe417"
     },
     {
       "path": "datasets/einvoicing-mandates/2026.07.15/einvoicing-mandates.csv",
@@ -196,6 +251,21 @@
       "path": "datasets/einvoicing-mandates/manifest.json",
       "bytes": 2460,
       "sha256": "efe7fe863b45e95c6b709d571db17066b733ef827e8e98ca404fa1fb7967b511"
+    },
+    {
+      "path": "datasets/eu-ai-enforcement/2026.08.06/eu-ai-enforcement.csv",
+      "bytes": 21384,
+      "sha256": "f1c03e2d1a75a8cb22c002d02a923408281e4dd6a3ddf06965c87bcb4ddb914d"
+    },
+    {
+      "path": "datasets/eu-ai-enforcement/2026.08.06/eu-ai-enforcement.json",
+      "bytes": 50287,
+      "sha256": "8801e80e46c2ac94c811a042ae1f15459adbc4c0fc4e0f5976bb6bcb9b381a97"
+    },
+    {
+      "path": "datasets/eu-ai-enforcement/manifest.json",
+      "bytes": 1755,
+      "sha256": "3fdda394ad7c1154855328c45f81a5b98eb732be65bf49f9ba530d04c0b05982"
     },
     {
       "path": "datasets/federal-ai-enforcement/2026.07.10/federal-ai-enforcement.csv",
@@ -238,9 +308,19 @@
       "sha256": "506d94f8966e3f12f1ae9d964684c5b62ecdb1878fc846bf38fdfd207277c805"
     },
     {
+      "path": "datasets/federal-ai-enforcement/2026.08.06/federal-ai-enforcement.csv",
+      "bytes": 40823,
+      "sha256": "47fadf042adc7350bd8cb40d5f95ea6747aecf45f0ae08a2cb0c64a3f5237f30"
+    },
+    {
+      "path": "datasets/federal-ai-enforcement/2026.08.06/federal-ai-enforcement.json",
+      "bytes": 110344,
+      "sha256": "982b2c728cdc2e180337cf87264df14328e19251dd61c1ebb9c68596e8e4fa0a"
+    },
+    {
       "path": "datasets/federal-ai-enforcement/manifest.json",
-      "bytes": 3968,
-      "sha256": "cede6909872792ee7e801f2d3774ef743df79dc3b916d91c5f4903180af609a4"
+      "bytes": 4684,
+      "sha256": "d7d3db515d2c82286761daed448e3ed27468b88dffbfb1166d65008bc6f7ed4a"
     },
     {
       "path": "datasets/frontier-framework-comparison/2026.07.12/frontier-framework-comparison.csv",
@@ -308,9 +388,29 @@
       "sha256": "38cee90a3d178ba88e3fdfcd36eb0d3b287106f30d1b12c4d57accf3f94481d5"
     },
     {
+      "path": "datasets/government-ai-readiness-comparison/2026.07.27/government-ai-readiness-comparison.csv",
+      "bytes": 3343,
+      "sha256": "35b02d041fee2860037a3dd8af54ee4196f395b5a28f1a556898f106335a640d"
+    },
+    {
+      "path": "datasets/government-ai-readiness-comparison/2026.07.27/government-ai-readiness-comparison.json",
+      "bytes": 13946,
+      "sha256": "013f58021b26d783c3fa1bdcb494b373aaf0f2da12e6ca9657cb9245c642295e"
+    },
+    {
+      "path": "datasets/government-ai-readiness-comparison/2026.07.30/government-ai-readiness-comparison.csv",
+      "bytes": 3343,
+      "sha256": "a3f06672494442794791900758d079e0e9df286fed7481f94307f1ed451199f9"
+    },
+    {
+      "path": "datasets/government-ai-readiness-comparison/2026.07.30/government-ai-readiness-comparison.json",
+      "bytes": 13946,
+      "sha256": "d4c581640ed3c91569af0515bb9d0d89a8b20998a344fc016b1f09796108f02e"
+    },
+    {
       "path": "datasets/government-ai-readiness-comparison/manifest.json",
-      "bytes": 3472,
-      "sha256": "7ca4a797e99e15db9bd5116721db4817c182333a852babdc6698e14e2e28b1af"
+      "bytes": 4994,
+      "sha256": "e233007ed56da6dab87814a034dabf0471256de702aa069e9ff1e477a3cd1cb2"
     },
     {
       "path": "datasets/government-ai-readiness/2026.07.20/government-ai-readiness.csv",
@@ -343,14 +443,34 @@
       "sha256": "e88ed1a75ca6c50d46a1dbfab66a4e01750f006c7772af901eda8269716d7a42"
     },
     {
+      "path": "datasets/government-ai-readiness/2026.07.27/government-ai-readiness.csv",
+      "bytes": 2411,
+      "sha256": "92205c3b447d4f89e143426b4dbe1c265f66d6b41d9783ed995f8fcd7f874ecc"
+    },
+    {
+      "path": "datasets/government-ai-readiness/2026.07.27/government-ai-readiness.json",
+      "bytes": 69990,
+      "sha256": "85f3039494ac32f6e268c840443416c343dacfcdc2296cc824df07673447881c"
+    },
+    {
+      "path": "datasets/government-ai-readiness/2026.07.30/government-ai-readiness.csv",
+      "bytes": 2411,
+      "sha256": "0889be358c1f3af4daa812aeb35b4b427b66452aec1eefb74b71f603a628bc45"
+    },
+    {
+      "path": "datasets/government-ai-readiness/2026.07.30/government-ai-readiness.json",
+      "bytes": 70813,
+      "sha256": "3b905592c849bbcb91ab169e294167c631b324e9d0be586e8bb105a3f196e72f"
+    },
+    {
       "path": "datasets/government-ai-readiness/manifest.json",
-      "bytes": 3210,
-      "sha256": "b69fb878bfa9926e4c6d9ffb83f566987f5f8090c54430be8a4e4ea0a7c35698"
+      "bytes": 4640,
+      "sha256": "e7c525b0ccc38ee456b6802b8ea31a8e5e6baa38828485b902ecee04141c582c"
     },
     {
       "path": "datasets/index.json",
-      "bytes": 6537,
-      "sha256": "e346617d60aeb86b63fad2ce45fe97ab0c29d67abd6c146e99af0930df71d774"
+      "bytes": 7697,
+      "sha256": "c8e749bcaa1e82e735ad6723134606dc2a7aeb637baba36443f99eb3d397e622"
     },
     {
       "path": "datasets/media-rights-provenance/2026.07.14/media-rights-provenance.csv",
@@ -428,9 +548,19 @@
       "sha256": "5bae9e0ae6c115d66c8323b5cf970d6b513bd992b723da8c31afd582468d8a8a"
     },
     {
+      "path": "datasets/model-deprecations/2026.07.30/model-deprecations.csv",
+      "bytes": 21095,
+      "sha256": "ba77dce0f38fa2fa87e70ca99101177eb2a4a95eea8906475c3eb6754c252e22"
+    },
+    {
+      "path": "datasets/model-deprecations/2026.07.30/model-deprecations.json",
+      "bytes": 27520,
+      "sha256": "bac50335bcdb41d0e70aa65422e060b31b72b0fbc776c64851e1d416107eb387"
+    },
+    {
       "path": "datasets/model-deprecations/manifest.json",
-      "bytes": 3829,
-      "sha256": "51f4f78ad9bd017209a00f156da373b50125a3313cd3828e05bbc9f43ceddf22"
+      "bytes": 4527,
+      "sha256": "2a96327ed81f977f3b808637b5b805d2b4093346a775d6d84b6fd5bef621cc3a"
     },
     {
       "path": "datasets/security-framework-changes/2026.07.15/security-framework-changes.csv",
@@ -533,9 +663,29 @@
       "sha256": "09f32e9acaf86a42837ec2e39f8808f8f5026b79a268e3efb08873e6820d8d90"
     },
     {
+      "path": "datasets/us-ai-law-changes/2026.07.30/us-ai-law-changes.csv",
+      "bytes": 19389,
+      "sha256": "c87687bdb9626795b8788178e4bebf0c57f0fcaf75d97ecdcbbc7adda825cadc"
+    },
+    {
+      "path": "datasets/us-ai-law-changes/2026.07.30/us-ai-law-changes.json",
+      "bytes": 23650,
+      "sha256": "d14b3d6ed1e5da39dbf86eb31cf4c7b43fd82079a128d4ba2b85091ef75967de"
+    },
+    {
+      "path": "datasets/us-ai-law-changes/2026.08.02/us-ai-law-changes.csv",
+      "bytes": 19407,
+      "sha256": "36d0bee7e2505dc1066605fb093f9760d6c147e5fbc99be13f6f5859de8b70f7"
+    },
+    {
+      "path": "datasets/us-ai-law-changes/2026.08.02/us-ai-law-changes.json",
+      "bytes": 23668,
+      "sha256": "de060e5972d76ea008da0306e7845e967c12468f0bf490ad266b59b8f077a4f9"
+    },
+    {
       "path": "datasets/us-ai-law-changes/manifest.json",
-      "bytes": 3168,
-      "sha256": "d1f60235f54d95bc7cea48f545779adc1d3c0f0223fc9141fc4cc9733c0aaa02"
+      "bytes": 4556,
+      "sha256": "e9d166681f74c084c45adec298e350a6df49228a86baad5a6e4c59262b12db6e"
     },
     {
       "path": "datasets/us-ai-procurement/2026.07.21/us-ai-procurement.csv",
@@ -563,14 +713,29 @@
       "sha256": "b312806f89a21c06a8a8435fd8469a9edbcf885c372d610fb912b6039cef83ba"
     },
     {
+      "path": "datasets/video-understanding-costs/2026.07.30/video-understanding-costs.csv",
+      "bytes": 15257,
+      "sha256": "44de7551778856179ce5bbcb5910be83b537fdf2ec1c7e44e1bb5ba54a989bd0"
+    },
+    {
+      "path": "datasets/video-understanding-costs/2026.07.30/video-understanding-costs.json",
+      "bytes": 27945,
+      "sha256": "9f6ca95ea09b6d2544854e8b0adaf60a0eb2f387d52438035ea559ae3879b5c4"
+    },
+    {
+      "path": "datasets/video-understanding-costs/manifest.json",
+      "bytes": 1867,
+      "sha256": "30226e7143b83b3b581b0921cb0932e6fe28d0aa1529c2cd9aa12341be9fdcdf"
+    },
+    {
       "path": "LICENSE.md",
       "bytes": 539,
       "sha256": "4d464cac88ea8f967d0db2b930d4bdcc28ddf9e3aca48e506d0fed36c3e9d36a"
     },
     {
       "path": "README.md",
-      "bytes": 3968,
-      "sha256": "64d0a580b71a521ade600d7b470e267f13c256ebb0b8d31ebe45c03cf6285db7"
+      "bytes": 4430,
+      "sha256": "ba610ba3d7093369ef63d954622eb635299a9e52b1efb423e74c2f0e3916ba5c"
     },
     {
       "path": "SECURITY.md",

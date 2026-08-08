@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/us-ai-law-change-dataset",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, US AI Law Change Dataset (data through 2026-07-17), https://vorplabs.com/ai-regulatory-updates/us-ai-law-change-dataset",
+  "citation": "Vorp Labs, US AI Law Change Dataset (data through 2026-08-02), https://vorplabs.com/ai-regulatory-updates/us-ai-law-change-dataset",
   "latest": {
-    "version": "2026.07.18",
-    "releasedOn": "2026-07-18",
-    "asOf": "2026-07-17",
+    "version": "2026.08.02",
+    "releasedOn": "2026-08-02",
+    "asOf": "2026-08-02",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/us-ai-law-changes/2026.07.18/us-ai-law-changes.json",
-        "bytes": 15911,
-        "sha256": "09f32e9acaf86a42837ec2e39f8808f8f5026b79a268e3efb08873e6820d8d90",
-        "records": 12
+        "path": "/datasets/us-ai-law-changes/2026.08.02/us-ai-law-changes.json",
+        "bytes": 23668,
+        "sha256": "de060e5972d76ea008da0306e7845e967c12468f0bf490ad266b59b8f077a4f9",
+        "records": 18
       },
       {
         "format": "csv",
-        "path": "/datasets/us-ai-law-changes/2026.07.18/us-ai-law-changes.csv",
-        "bytes": 12922,
-        "sha256": "da81319519851d89f32692a64ebef0498cf528301757c4cfff4202065caba4d1",
-        "records": 12
+        "path": "/datasets/us-ai-law-changes/2026.08.02/us-ai-law-changes.csv",
+        "bytes": 19407,
+        "sha256": "36d0bee7e2505dc1066605fb093f9760d6c147e5fbc99be13f6f5859de8b70f7",
+        "records": 18
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.08.02",
+      "releasedOn": "2026-08-02",
+      "asOf": "2026-08-02",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/us-ai-law-changes/2026.08.02/us-ai-law-changes.json",
+          "bytes": 23668,
+          "sha256": "de060e5972d76ea008da0306e7845e967c12468f0bf490ad266b59b8f077a4f9",
+          "records": 18
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/us-ai-law-changes/2026.08.02/us-ai-law-changes.csv",
+          "bytes": 19407,
+          "sha256": "36d0bee7e2505dc1066605fb093f9760d6c147e5fbc99be13f6f5859de8b70f7",
+          "records": 18
+        }
+      ]
+    },
+    {
+      "version": "2026.07.30",
+      "releasedOn": "2026-07-30",
+      "asOf": "2026-07-30",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/us-ai-law-changes/2026.07.30/us-ai-law-changes.json",
+          "bytes": 23650,
+          "sha256": "d14b3d6ed1e5da39dbf86eb31cf4c7b43fd82079a128d4ba2b85091ef75967de",
+          "records": 18
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/us-ai-law-changes/2026.07.30/us-ai-law-changes.csv",
+          "bytes": 19389,
+          "sha256": "c87687bdb9626795b8788178e4bebf0c57f0fcaf75d97ecdcbbc7adda825cadc",
+          "records": 18
+        }
+      ]
+    },
     {
       "version": "2026.07.18",
       "releasedOn": "2026-07-18",

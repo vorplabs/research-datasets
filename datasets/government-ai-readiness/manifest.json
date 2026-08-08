@@ -6,28 +6,72 @@
   "licenseLabel": "CC BY 4.0",
   "citation": "Vorp Labs Research, \"Government AI Readiness Tracker,\" vorplabs.com, 2026.",
   "latest": {
-    "version": "2026.07.23",
-    "releasedOn": "2026-07-23",
-    "asOf": "2026-07-23",
+    "version": "2026.07.30",
+    "releasedOn": "2026-07-30",
+    "asOf": "2026-07-30",
     "schemaVersion": 2,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/government-ai-readiness/2026.07.23/government-ai-readiness.json",
-        "bytes": 69881,
-        "sha256": "e88ed1a75ca6c50d46a1dbfab66a4e01750f006c7772af901eda8269716d7a42",
+        "path": "/datasets/government-ai-readiness/2026.07.30/government-ai-readiness.json",
+        "bytes": 70813,
+        "sha256": "3b905592c849bbcb91ab169e294167c631b324e9d0be586e8bb105a3f196e72f",
         "records": 8
       },
       {
         "format": "csv",
-        "path": "/datasets/government-ai-readiness/2026.07.23/government-ai-readiness.csv",
+        "path": "/datasets/government-ai-readiness/2026.07.30/government-ai-readiness.csv",
         "bytes": 2411,
-        "sha256": "7e4d95a503dbd54879dbefb9de65ea40f50d133cb1b39c4aa65b9e485b53d8a2",
+        "sha256": "0889be358c1f3af4daa812aeb35b4b427b66452aec1eefb74b71f603a628bc45",
         "records": 8
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.07.30",
+      "releasedOn": "2026-07-30",
+      "asOf": "2026-07-30",
+      "schemaVersion": 2,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/government-ai-readiness/2026.07.30/government-ai-readiness.json",
+          "bytes": 70813,
+          "sha256": "3b905592c849bbcb91ab169e294167c631b324e9d0be586e8bb105a3f196e72f",
+          "records": 8
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/government-ai-readiness/2026.07.30/government-ai-readiness.csv",
+          "bytes": 2411,
+          "sha256": "0889be358c1f3af4daa812aeb35b4b427b66452aec1eefb74b71f603a628bc45",
+          "records": 8
+        }
+      ]
+    },
+    {
+      "version": "2026.07.27",
+      "releasedOn": "2026-07-27",
+      "asOf": "2026-07-23",
+      "schemaVersion": 2,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/government-ai-readiness/2026.07.27/government-ai-readiness.json",
+          "bytes": 69990,
+          "sha256": "85f3039494ac32f6e268c840443416c343dacfcdc2296cc824df07673447881c",
+          "records": 8
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/government-ai-readiness/2026.07.27/government-ai-readiness.csv",
+          "bytes": 2411,
+          "sha256": "92205c3b447d4f89e143426b4dbe1c265f66d6b41d9783ed995f8fcd7f874ecc",
+          "records": 8
+        }
+      ]
+    },
     {
       "version": "2026.07.23",
       "releasedOn": "2026-07-23",

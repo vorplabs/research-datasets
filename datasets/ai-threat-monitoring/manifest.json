@@ -4,30 +4,52 @@
   "canonicalPage": "https://vorplabs.com/ai-threat-monitoring",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, AI Scam & Fraud Tracker (as of 2026-07-10), https://vorplabs.com/ai-threat-monitoring",
+  "citation": "Vorp Labs, AI Scam & Fraud Tracker (as of 2026-08-05), https://vorplabs.com/ai-threat-monitoring",
   "latest": {
-    "version": "2026.07.17",
-    "releasedOn": "2026-07-17",
-    "asOf": "2026-07-10",
+    "version": "2026.08.05",
+    "releasedOn": "2026-08-05",
+    "asOf": "2026-08-05",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/ai-threat-monitoring/2026.07.17/ai-threat-monitoring.json",
-        "bytes": 40947,
-        "sha256": "565071db9b390b75eaf91aef793da7b7406dcea3d87ad049e07995b79bb3c0d2",
-        "records": 12
+        "path": "/datasets/ai-threat-monitoring/2026.08.05/ai-threat-monitoring.json",
+        "bytes": 46348,
+        "sha256": "54be1304223c9b56e76518529fc9dced6e8c5a81ccf79929bc45211f6efc64bd",
+        "records": 13
       },
       {
         "format": "csv",
-        "path": "/datasets/ai-threat-monitoring/2026.07.17/ai-threat-monitoring.csv",
-        "bytes": 16276,
-        "sha256": "69f189a7720973c668ccce5884562780f0c8c6aea4b7484f6b94c9692e35cf8b",
-        "records": 12
+        "path": "/datasets/ai-threat-monitoring/2026.08.05/ai-threat-monitoring.csv",
+        "bytes": 18765,
+        "sha256": "fd2faa08d2ce4c236394873ab39f56a698b2b86c6920db4c9d1e81051525138b",
+        "records": 13
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.08.05",
+      "releasedOn": "2026-08-05",
+      "asOf": "2026-08-05",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/ai-threat-monitoring/2026.08.05/ai-threat-monitoring.json",
+          "bytes": 46348,
+          "sha256": "54be1304223c9b56e76518529fc9dced6e8c5a81ccf79929bc45211f6efc64bd",
+          "records": 13
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/ai-threat-monitoring/2026.08.05/ai-threat-monitoring.csv",
+          "bytes": 18765,
+          "sha256": "fd2faa08d2ce4c236394873ab39f56a698b2b86c6920db4c9d1e81051525138b",
+          "records": 13
+        }
+      ]
+    },
     {
       "version": "2026.07.17",
       "releasedOn": "2026-07-17",
