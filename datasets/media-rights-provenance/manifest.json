@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/models/media-rights",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, AI Media Rights, Consent & Provenance Registry (as of 2026-07-15), https://vorplabs.com/models/media-rights",
+  "citation": "Vorp Labs, AI Media Rights, Consent & Provenance Registry (as of 2026-12-02), https://vorplabs.com/models/media-rights",
   "latest": {
-    "version": "2026.07.17",
-    "releasedOn": "2026-07-17",
-    "asOf": "2026-07-15",
+    "version": "2026.12.02",
+    "releasedOn": "2026-12-02",
+    "asOf": "2026-12-02",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/media-rights-provenance/2026.07.17/media-rights-provenance.json",
-        "bytes": 49543,
-        "sha256": "5e1fcc5c12e8a8ba9c17e271c4fd4129490058fcb378f4d6fad746cea313b28b",
+        "path": "/datasets/media-rights-provenance/2026.12.02/media-rights-provenance.json",
+        "bytes": 51522,
+        "sha256": "7d6f79aa1338aebefb784ddce49aac80f8b3f68f609d3b13f968fbe753e8985f",
         "records": 15
       },
       {
         "format": "csv",
-        "path": "/datasets/media-rights-provenance/2026.07.17/media-rights-provenance.csv",
-        "bytes": 24889,
-        "sha256": "071779e36d68e940437f7a18a6f98b11e7440264b7be6b448f8cb77270e493d4",
+        "path": "/datasets/media-rights-provenance/2026.12.02/media-rights-provenance.csv",
+        "bytes": 25387,
+        "sha256": "d90e5bd6686b2e72c76ba648060aef46f0d5a4c05c800a96790312211de84056",
         "records": 15
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.12.02",
+      "releasedOn": "2026-12-02",
+      "asOf": "2026-12-02",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/media-rights-provenance/2026.12.02/media-rights-provenance.json",
+          "bytes": 51522,
+          "sha256": "7d6f79aa1338aebefb784ddce49aac80f8b3f68f609d3b13f968fbe753e8985f",
+          "records": 15
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/media-rights-provenance/2026.12.02/media-rights-provenance.csv",
+          "bytes": 25387,
+          "sha256": "d90e5bd6686b2e72c76ba648060aef46f0d5a4c05c800a96790312211de84056",
+          "records": 15
+        }
+      ]
+    },
+    {
+      "version": "2026.08.10",
+      "releasedOn": "2026-08-10",
+      "asOf": "2026-08-10",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/media-rights-provenance/2026.08.10/media-rights-provenance.json",
+          "bytes": 50532,
+          "sha256": "e74a25467586945a4f742103e0a146006042defc21111928b63ce64f4dd3a8d9",
+          "records": 15
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/media-rights-provenance/2026.08.10/media-rights-provenance.csv",
+          "bytes": 25166,
+          "sha256": "851f1958f496cee8b57ec773d7202d5401b269e1f7cc1b6a20269560eb92ebb0",
+          "records": 15
+        }
+      ]
+    },
     {
       "version": "2026.07.17",
       "releasedOn": "2026-07-17",

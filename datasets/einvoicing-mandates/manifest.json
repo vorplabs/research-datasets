@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/e-invoicing-mandates",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, E-Invoicing Mandate Tracker (data through 2026-07-15), https://vorplabs.com/e-invoicing-mandates",
+  "citation": "Vorp Labs, E-Invoicing Mandate Tracker (data through 2026-08-15), https://vorplabs.com/e-invoicing-mandates",
   "latest": {
-    "version": "2026.07.17",
-    "releasedOn": "2026-07-17",
-    "asOf": "2026-07-15",
+    "version": "2026.09.07",
+    "releasedOn": "2026-09-07",
+    "asOf": "2026-08-15",
     "schemaVersion": 2,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/einvoicing-mandates/2026.07.17/einvoicing-mandates.json",
+        "path": "/datasets/einvoicing-mandates/2026.09.07/einvoicing-mandates.json",
         "bytes": 15070,
-        "sha256": "aac2c81c0c133651a0ea9cbb26a5dc1d1f39ba78f8f2ba02cf41a065fbe0bbec",
+        "sha256": "5c2cb6d27bd632cff6793e1ed4a8fd31026335c1883aeb08c350c5c018946545",
         "records": 15
       },
       {
         "format": "csv",
-        "path": "/datasets/einvoicing-mandates/2026.07.17/einvoicing-mandates.csv",
+        "path": "/datasets/einvoicing-mandates/2026.09.07/einvoicing-mandates.csv",
         "bytes": 10195,
-        "sha256": "3a5d0d27fb7b2735989e5ab10fba0b2e127c51ff50aa4fab8fa41aefa2e082c8",
+        "sha256": "5ae282b570afec1f1f3f6d51ba6d30aa6d5880afc04521d5f59f53972169bc14",
         "records": 15
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.09.07",
+      "releasedOn": "2026-09-07",
+      "asOf": "2026-08-15",
+      "schemaVersion": 2,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/einvoicing-mandates/2026.09.07/einvoicing-mandates.json",
+          "bytes": 15070,
+          "sha256": "5c2cb6d27bd632cff6793e1ed4a8fd31026335c1883aeb08c350c5c018946545",
+          "records": 15
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/einvoicing-mandates/2026.09.07/einvoicing-mandates.csv",
+          "bytes": 10195,
+          "sha256": "5ae282b570afec1f1f3f6d51ba6d30aa6d5880afc04521d5f59f53972169bc14",
+          "records": 15
+        }
+      ]
+    },
+    {
+      "version": "2026.08.15",
+      "releasedOn": "2026-08-15",
+      "asOf": "2026-08-15",
+      "schemaVersion": 2,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/einvoicing-mandates/2026.08.15/einvoicing-mandates.json",
+          "bytes": 15070,
+          "sha256": "2f7ede779c6371eaa52847ef383606607e47fc5bc56eb8c101b18f0e03146ad4",
+          "records": 15
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/einvoicing-mandates/2026.08.15/einvoicing-mandates.csv",
+          "bytes": 10195,
+          "sha256": "7e049ba034050e419965ae4109c91d26063f9e1a7d26e35ae2b1dc8ee70a864b",
+          "records": 15
+        }
+      ]
+    },
     {
       "version": "2026.07.17",
       "releasedOn": "2026-07-17",

@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/eu-enforcement",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, EU AI Enforcement Tracker (as of 2026-08-06), https://vorplabs.com/ai-regulatory-updates/eu-enforcement",
+  "citation": "Vorp Labs, EU AI Enforcement Tracker (as of 2026-11-20), https://vorplabs.com/ai-regulatory-updates/eu-enforcement",
   "latest": {
-    "version": "2026.08.06",
-    "releasedOn": "2026-08-06",
-    "asOf": "2026-08-06",
+    "version": "2026.11.20",
+    "releasedOn": "2026-11-20",
+    "asOf": "2026-11-20",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/eu-ai-enforcement/2026.08.06/eu-ai-enforcement.json",
-        "bytes": 50287,
-        "sha256": "8801e80e46c2ac94c811a042ae1f15459adbc4c0fc4e0f5976bb6bcb9b381a97",
+        "path": "/datasets/eu-ai-enforcement/2026.11.20/eu-ai-enforcement.json",
+        "bytes": 54736,
+        "sha256": "ad2e8da9e3d484ce16f5006082d0b6a819e8280d1d6363d12198395872abc9cb",
         "records": 14
       },
       {
         "format": "csv",
-        "path": "/datasets/eu-ai-enforcement/2026.08.06/eu-ai-enforcement.csv",
-        "bytes": 21384,
-        "sha256": "f1c03e2d1a75a8cb22c002d02a923408281e4dd6a3ddf06965c87bcb4ddb914d",
+        "path": "/datasets/eu-ai-enforcement/2026.11.20/eu-ai-enforcement.csv",
+        "bytes": 22715,
+        "sha256": "980654c7284946257ac226462e37dcaebd59839600d127cfbf7d873d7e66ef3e",
         "records": 14
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.11.20",
+      "releasedOn": "2026-11-20",
+      "asOf": "2026-11-20",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/eu-ai-enforcement/2026.11.20/eu-ai-enforcement.json",
+          "bytes": 54736,
+          "sha256": "ad2e8da9e3d484ce16f5006082d0b6a819e8280d1d6363d12198395872abc9cb",
+          "records": 14
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/eu-ai-enforcement/2026.11.20/eu-ai-enforcement.csv",
+          "bytes": 22715,
+          "sha256": "980654c7284946257ac226462e37dcaebd59839600d127cfbf7d873d7e66ef3e",
+          "records": 14
+        }
+      ]
+    },
+    {
+      "version": "2026.10.02",
+      "releasedOn": "2026-10-02",
+      "asOf": "2026-10-02",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/eu-ai-enforcement/2026.10.02/eu-ai-enforcement.json",
+          "bytes": 51722,
+          "sha256": "406bb99a836f8f93626d59fc8c042c9bf6e34a25f00e3cbb0fae87d85d41463d",
+          "records": 14
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/eu-ai-enforcement/2026.10.02/eu-ai-enforcement.csv",
+          "bytes": 22057,
+          "sha256": "8c3dfebb6881312ab285528f7b637bd2e87c090fa8f95e50a764cfa6c0bc13cd",
+          "records": 14
+        }
+      ]
+    },
     {
       "version": "2026.08.06",
       "releasedOn": "2026-08-06",

@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/models/deprecations",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, AI Model Deprecation Tracker (as of 2026-07-30), https://vorplabs.com/models/deprecations",
+  "citation": "Vorp Labs, AI Model Deprecation Tracker (as of 2026-11-26), https://vorplabs.com/models/deprecations",
   "latest": {
-    "version": "2026.07.30",
-    "releasedOn": "2026-07-30",
-    "asOf": "2026-07-30",
+    "version": "2026.11.26",
+    "releasedOn": "2026-11-26",
+    "asOf": "2026-11-26",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/model-deprecations/2026.07.30/model-deprecations.json",
-        "bytes": 27520,
-        "sha256": "bac50335bcdb41d0e70aa65422e060b31b72b0fbc776c64851e1d416107eb387",
-        "records": 50
+        "path": "/datasets/model-deprecations/2026.11.26/model-deprecations.json",
+        "bytes": 45211,
+        "sha256": "439b6a66d569a8f2e08e7e630b202b31aa11fca3b38ff77dee6ed3d55e2b5b7c",
+        "records": 76
       },
       {
         "format": "csv",
-        "path": "/datasets/model-deprecations/2026.07.30/model-deprecations.csv",
-        "bytes": 21095,
-        "sha256": "ba77dce0f38fa2fa87e70ca99101177eb2a4a95eea8906475c3eb6754c252e22",
-        "records": 50
+        "path": "/datasets/model-deprecations/2026.11.26/model-deprecations.csv",
+        "bytes": 35116,
+        "sha256": "33eec949d98fcc209bde4643f137e395b6d950c9a2f4ca212869a772628352ab",
+        "records": 76
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.11.26",
+      "releasedOn": "2026-11-26",
+      "asOf": "2026-11-26",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/model-deprecations/2026.11.26/model-deprecations.json",
+          "bytes": 45211,
+          "sha256": "439b6a66d569a8f2e08e7e630b202b31aa11fca3b38ff77dee6ed3d55e2b5b7c",
+          "records": 76
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/model-deprecations/2026.11.26/model-deprecations.csv",
+          "bytes": 35116,
+          "sha256": "33eec949d98fcc209bde4643f137e395b6d950c9a2f4ca212869a772628352ab",
+          "records": 76
+        }
+      ]
+    },
+    {
+      "version": "2026.09.07",
+      "releasedOn": "2026-09-07",
+      "asOf": "2026-09-07",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/model-deprecations/2026.09.07/model-deprecations.json",
+          "bytes": 27675,
+          "sha256": "ad77b1351b76775aca0abe4941a1a38b4dc0d0f376b87d6cb949c752e00ad50b",
+          "records": 50
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/model-deprecations/2026.09.07/model-deprecations.csv",
+          "bytes": 21250,
+          "sha256": "c1f1d7666a08c93f88b84383674c241ebffb8021365ee98c50ae981a199dcd7e",
+          "records": 50
+        }
+      ]
+    },
     {
       "version": "2026.07.30",
       "releasedOn": "2026-07-30",

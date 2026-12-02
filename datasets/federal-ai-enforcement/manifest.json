@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/federal-enforcement",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, US Federal AI Enforcement Tracker (as of 2026-08-06), https://vorplabs.com/ai-regulatory-updates/federal-enforcement",
+  "citation": "Vorp Labs, US Federal AI Enforcement Tracker (as of 2026-10-24), https://vorplabs.com/ai-regulatory-updates/federal-enforcement",
   "latest": {
-    "version": "2026.08.06",
-    "releasedOn": "2026-08-06",
-    "asOf": "2026-08-06",
+    "version": "2026.10.24",
+    "releasedOn": "2026-10-24",
+    "asOf": "2026-10-24",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/federal-ai-enforcement/2026.08.06/federal-ai-enforcement.json",
-        "bytes": 110344,
-        "sha256": "982b2c728cdc2e180337cf87264df14328e19251dd61c1ebb9c68596e8e4fa0a",
-        "records": 44
+        "path": "/datasets/federal-ai-enforcement/2026.10.24/federal-ai-enforcement.json",
+        "bytes": 144993,
+        "sha256": "b050584ddb3326902087ed93d2b01b4c1271e1ed2018329a165dcc0fdaaff103",
+        "records": 48
       },
       {
         "format": "csv",
-        "path": "/datasets/federal-ai-enforcement/2026.08.06/federal-ai-enforcement.csv",
-        "bytes": 40823,
-        "sha256": "47fadf042adc7350bd8cb40d5f95ea6747aecf45f0ae08a2cb0c64a3f5237f30",
-        "records": 44
+        "path": "/datasets/federal-ai-enforcement/2026.10.24/federal-ai-enforcement.csv",
+        "bytes": 52265,
+        "sha256": "43044ac913d542b2d1388ceab0c227c68109662d577fbc755896b5fa15265758",
+        "records": 48
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/federal-ai-enforcement/2026.10.24/federal-ai-enforcement.json",
+          "bytes": 144993,
+          "sha256": "b050584ddb3326902087ed93d2b01b4c1271e1ed2018329a165dcc0fdaaff103",
+          "records": 48
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/federal-ai-enforcement/2026.10.24/federal-ai-enforcement.csv",
+          "bytes": 52265,
+          "sha256": "43044ac913d542b2d1388ceab0c227c68109662d577fbc755896b5fa15265758",
+          "records": 48
+        }
+      ]
+    },
+    {
+      "version": "2026.09.09",
+      "releasedOn": "2026-09-09",
+      "asOf": "2026-09-09",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/federal-ai-enforcement/2026.09.09/federal-ai-enforcement.json",
+          "bytes": 118459,
+          "sha256": "244758ece15caf1f19c6bc52e38235259579eb67829d8f3b4cfed801896ecb7b",
+          "records": 44
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/federal-ai-enforcement/2026.09.09/federal-ai-enforcement.csv",
+          "bytes": 43332,
+          "sha256": "68c33c56beb2a12840410bfd3c9142f68c8209d84d9005ce6146c6852c6ce0f2",
+          "records": 44
+        }
+      ]
+    },
     {
       "version": "2026.08.06",
       "releasedOn": "2026-08-06",

@@ -35,9 +35,9 @@
       "title": "E-Invoicing Mandate Phase Dataset",
       "canonicalPage": "https://vorplabs.com/e-invoicing-mandates",
       "manifest": "/datasets/einvoicing-mandates/manifest.json",
-      "latestVersion": "2026.07.17",
-      "releasedOn": "2026-07-17",
-      "asOf": "2026-07-15",
+      "latestVersion": "2026.09.07",
+      "releasedOn": "2026-09-07",
+      "asOf": "2026-08-15",
       "records": 15
     },
     {
@@ -45,19 +45,19 @@
       "title": "US Federal AI Enforcement Tracker",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/federal-enforcement",
       "manifest": "/datasets/federal-ai-enforcement/manifest.json",
-      "latestVersion": "2026.08.06",
-      "releasedOn": "2026-08-06",
-      "asOf": "2026-08-06",
-      "records": 44
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
+      "records": 48
     },
     {
       "dataset": "ai-hallucination-sanctions",
       "title": "AI Hallucination Court Sanctions Tracker",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/ai-hallucination-sanctions",
       "manifest": "/datasets/ai-hallucination-sanctions/manifest.json",
-      "latestVersion": "2026.07.20",
-      "releasedOn": "2026-07-20",
-      "asOf": "2026-07-19",
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
       "records": 10
     },
     {
@@ -65,19 +65,19 @@
       "title": "US State AG AI Enforcement Tracker",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/state-ag-enforcement",
       "manifest": "/datasets/state-ag-ai-enforcement/manifest.json",
-      "latestVersion": "2026.07.19",
-      "releasedOn": "2026-07-19",
-      "asOf": "2026-07-18",
-      "records": 9
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
+      "records": 13
     },
     {
       "dataset": "eu-ai-enforcement",
       "title": "EU AI Enforcement Tracker",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/eu-enforcement",
       "manifest": "/datasets/eu-ai-enforcement/manifest.json",
-      "latestVersion": "2026.08.06",
-      "releasedOn": "2026-08-06",
-      "asOf": "2026-08-06",
+      "latestVersion": "2026.11.20",
+      "releasedOn": "2026-11-20",
+      "asOf": "2026-11-20",
       "records": 14
     },
     {
@@ -85,9 +85,9 @@
       "title": "AI Scam & Fraud Tracker",
       "canonicalPage": "https://vorplabs.com/ai-threat-monitoring",
       "manifest": "/datasets/ai-threat-monitoring/manifest.json",
-      "latestVersion": "2026.08.05",
-      "releasedOn": "2026-08-05",
-      "asOf": "2026-08-05",
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-08-12",
       "records": 13
     },
     {
@@ -115,9 +115,9 @@
       "title": "Deepfake & AI Impersonation Law Tracker",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/deepfake-laws",
       "manifest": "/datasets/deepfake-laws/manifest.json",
-      "latestVersion": "2026.07.30",
-      "releasedOn": "2026-07-30",
-      "asOf": "2026-07-30",
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
       "records": 44
     },
     {
@@ -125,18 +125,18 @@
       "title": "AI Model Deprecation Tracker",
       "canonicalPage": "https://vorplabs.com/models/deprecations",
       "manifest": "/datasets/model-deprecations/manifest.json",
-      "latestVersion": "2026.07.30",
-      "releasedOn": "2026-07-30",
-      "asOf": "2026-07-30",
-      "records": 50
+      "latestVersion": "2026.11.26",
+      "releasedOn": "2026-11-26",
+      "asOf": "2026-11-26",
+      "records": 76
     },
     {
       "dataset": "frontier-framework-comparison",
       "title": "Frontier AI Safety Framework Comparison Dataset",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/frontier-ai-framework-comparison",
       "manifest": "/datasets/frontier-framework-comparison/manifest.json",
-      "latestVersion": "2026.07.26",
-      "releasedOn": "2026-07-26",
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
       "asOf": "2026-07-12",
       "records": 12
     },
@@ -155,9 +155,9 @@
       "title": "AI Media Rights, Consent & Provenance Registry",
       "canonicalPage": "https://vorplabs.com/models/media-rights",
       "manifest": "/datasets/media-rights-provenance/manifest.json",
-      "latestVersion": "2026.07.17",
-      "releasedOn": "2026-07-17",
-      "asOf": "2026-07-15",
+      "latestVersion": "2026.12.02",
+      "releasedOn": "2026-12-02",
+      "asOf": "2026-12-02",
       "records": 15
     },
     {
@@ -165,9 +165,9 @@
       "title": "US Public-Sector AI Procurement Clause and Policy Inventory",
       "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/us-ai-procurement",
       "manifest": "/datasets/us-ai-procurement/manifest.json",
-      "latestVersion": "2026.07.23",
-      "releasedOn": "2026-07-23",
-      "asOf": "2026-07-23",
+      "latestVersion": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
       "records": 23
     },
     {
@@ -175,19 +175,19 @@
       "title": "AI Agent Liability, Insurance, and Attestation Tracker",
       "canonicalPage": "https://vorplabs.com/ai-agent-liability",
       "manifest": "/datasets/ai-agent-liability/manifest.json",
-      "latestVersion": "2026.07.21",
-      "releasedOn": "2026-07-21",
-      "asOf": "2026-07-21",
-      "records": 28
+      "latestVersion": "2026.12.02",
+      "releasedOn": "2026-12-02",
+      "asOf": "2026-12-02",
+      "records": 32
     },
     {
       "dataset": "ai-insurance-exclusions",
       "title": "AI Insurance Exclusions Evidence Ledger",
       "canonicalPage": "https://vorplabs.com/ai-insurance-exclusions",
       "manifest": "/datasets/ai-insurance-exclusions/manifest.json",
-      "latestVersion": "2026.07.22",
-      "releasedOn": "2026-07-22",
-      "asOf": "2026-07-22",
+      "latestVersion": "2026.11.20",
+      "releasedOn": "2026-11-20",
+      "asOf": "2026-11-20",
       "records": 12
     },
     {
@@ -195,10 +195,10 @@
       "title": "Video Understanding API Specs and Cost per Analyzed Minute",
       "canonicalPage": "https://vorplabs.com/models/video-understanding-costs",
       "manifest": "/datasets/video-understanding-costs/manifest.json",
-      "latestVersion": "2026.07.30",
-      "releasedOn": "2026-07-30",
-      "asOf": "2026-07-30",
-      "records": 14
+      "latestVersion": "2026.12.02",
+      "releasedOn": "2026-12-02",
+      "asOf": "2026-12-02",
+      "records": 25
     }
   ]
 }

@@ -6,28 +6,72 @@
   "licenseLabel": "CC BY 4.0",
   "citation": "Vorp Labs Research, Video Understanding API Specs and Cost per Analyzed Minute, vorplabs.com/models/video-understanding-costs",
   "latest": {
-    "version": "2026.07.30",
-    "releasedOn": "2026-07-30",
-    "asOf": "2026-07-30",
-    "schemaVersion": 1,
+    "version": "2026.12.02",
+    "releasedOn": "2026-12-02",
+    "asOf": "2026-12-02",
+    "schemaVersion": 2,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/video-understanding-costs/2026.07.30/video-understanding-costs.json",
-        "bytes": 27945,
-        "sha256": "9f6ca95ea09b6d2544854e8b0adaf60a0eb2f387d52438035ea559ae3879b5c4",
-        "records": 14
+        "path": "/datasets/video-understanding-costs/2026.12.02/video-understanding-costs.json",
+        "bytes": 52078,
+        "sha256": "90500f424df675297d1a173343513b9561bcddf6fb86f2d119ea5ce516e16aa0",
+        "records": 25
       },
       {
         "format": "csv",
-        "path": "/datasets/video-understanding-costs/2026.07.30/video-understanding-costs.csv",
-        "bytes": 15257,
-        "sha256": "44de7551778856179ce5bbcb5910be83b537fdf2ec1c7e44e1bb5ba54a989bd0",
-        "records": 14
+        "path": "/datasets/video-understanding-costs/2026.12.02/video-understanding-costs.csv",
+        "bytes": 31444,
+        "sha256": "3659370b45bbbaa21488d344e4ff245407eeaf95633263b47a5f2c8e57fba14e",
+        "records": 25
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.12.02",
+      "releasedOn": "2026-12-02",
+      "asOf": "2026-12-02",
+      "schemaVersion": 2,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/video-understanding-costs/2026.12.02/video-understanding-costs.json",
+          "bytes": 52078,
+          "sha256": "90500f424df675297d1a173343513b9561bcddf6fb86f2d119ea5ce516e16aa0",
+          "records": 25
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/video-understanding-costs/2026.12.02/video-understanding-costs.csv",
+          "bytes": 31444,
+          "sha256": "3659370b45bbbaa21488d344e4ff245407eeaf95633263b47a5f2c8e57fba14e",
+          "records": 25
+        }
+      ]
+    },
+    {
+      "version": "2026.09.07",
+      "releasedOn": "2026-09-07",
+      "asOf": "2026-07-30",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/video-understanding-costs/2026.09.07/video-understanding-costs.json",
+          "bytes": 27882,
+          "sha256": "925d1ae7ca843a697ec861d965de37aa6044023cb65bc5cd986f3bd128f63134",
+          "records": 14
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/video-understanding-costs/2026.09.07/video-understanding-costs.csv",
+          "bytes": 15194,
+          "sha256": "33bb7ff5113e115cbb9034265e877926021322d1cef377c79c29139718cf6021",
+          "records": 14
+        }
+      ]
+    },
     {
       "version": "2026.07.30",
       "releasedOn": "2026-07-30",

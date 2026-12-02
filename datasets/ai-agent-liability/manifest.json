@@ -4,30 +4,52 @@
   "canonicalPage": "https://vorplabs.com/ai-agent-liability",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, AI Agent Liability, Insurance, and Attestation Tracker (as of 2026-07-21), https://vorplabs.com/ai-agent-liability",
+  "citation": "Vorp Labs, AI Agent Liability, Insurance, and Attestation Tracker (as of 2026-12-02), https://vorplabs.com/ai-agent-liability",
   "latest": {
-    "version": "2026.07.21",
-    "releasedOn": "2026-07-21",
-    "asOf": "2026-07-21",
+    "version": "2026.12.02",
+    "releasedOn": "2026-12-02",
+    "asOf": "2026-12-02",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/ai-agent-liability/2026.07.21/ai-agent-liability.json",
-        "bytes": 35001,
-        "sha256": "5f8aca0d63bf951f24f1f7f7a9b89ebffa58868f2ce10f5cb2d8380b17f0c386",
-        "records": 28
+        "path": "/datasets/ai-agent-liability/2026.12.02/ai-agent-liability.json",
+        "bytes": 39843,
+        "sha256": "c69f512fca60be758d4edc7e79dcf30d8ef3bf0ef809bc6bfad6ec080399b7a4",
+        "records": 32
       },
       {
         "format": "csv",
-        "path": "/datasets/ai-agent-liability/2026.07.21/ai-agent-liability.csv",
-        "bytes": 19769,
-        "sha256": "b9fca0ce37f58d6cff02308bd7b57927fda45d5c693e43a04c94241b813f77b5",
-        "records": 28
+        "path": "/datasets/ai-agent-liability/2026.12.02/ai-agent-liability.csv",
+        "bytes": 23755,
+        "sha256": "108f0b1a451ef95266eaa4eba7da6aae342a9964f4612900d72d0955180401ac",
+        "records": 32
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.12.02",
+      "releasedOn": "2026-12-02",
+      "asOf": "2026-12-02",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/ai-agent-liability/2026.12.02/ai-agent-liability.json",
+          "bytes": 39843,
+          "sha256": "c69f512fca60be758d4edc7e79dcf30d8ef3bf0ef809bc6bfad6ec080399b7a4",
+          "records": 32
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/ai-agent-liability/2026.12.02/ai-agent-liability.csv",
+          "bytes": 23755,
+          "sha256": "108f0b1a451ef95266eaa4eba7da6aae342a9964f4612900d72d0955180401ac",
+          "records": 32
+        }
+      ]
+    },
     {
       "version": "2026.07.21",
       "releasedOn": "2026-07-21",

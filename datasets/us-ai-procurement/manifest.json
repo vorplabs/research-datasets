@@ -4,30 +4,52 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/us-ai-procurement",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, US Public-Sector AI Procurement Clause and Policy Inventory (as of 2026-07-23), https://vorplabs.com/ai-regulatory-updates/us-ai-procurement",
+  "citation": "Vorp Labs, US Public-Sector AI Procurement Clause and Policy Inventory (as of 2026-10-24), https://vorplabs.com/ai-regulatory-updates/us-ai-procurement",
   "latest": {
-    "version": "2026.07.23",
-    "releasedOn": "2026-07-23",
-    "asOf": "2026-07-23",
+    "version": "2026.10.24",
+    "releasedOn": "2026-10-24",
+    "asOf": "2026-10-24",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/us-ai-procurement/2026.07.23/us-ai-procurement.json",
-        "bytes": 28422,
-        "sha256": "ae2ea9bd5bb7e5381864544a6208014b0a24c40e236593d0a0dc8757745f9da1",
+        "path": "/datasets/us-ai-procurement/2026.10.24/us-ai-procurement.json",
+        "bytes": 30854,
+        "sha256": "53050073087af71abe3608e4e3123a9c73a7eabe697dc0fa64e675a9f1e4ffc7",
         "records": 23
       },
       {
         "format": "csv",
-        "path": "/datasets/us-ai-procurement/2026.07.23/us-ai-procurement.csv",
-        "bytes": 20794,
-        "sha256": "7a43fd43ccbcdf3d50c3530ef5b601216513732112b360dcdb8f469c9613f2cd",
+        "path": "/datasets/us-ai-procurement/2026.10.24/us-ai-procurement.csv",
+        "bytes": 23176,
+        "sha256": "73538d53b45fbc1bebe2ccda80f76e685c05bcb0d8c457ac5e86f8eb13f1cdc0",
         "records": 23
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/us-ai-procurement/2026.10.24/us-ai-procurement.json",
+          "bytes": 30854,
+          "sha256": "53050073087af71abe3608e4e3123a9c73a7eabe697dc0fa64e675a9f1e4ffc7",
+          "records": 23
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/us-ai-procurement/2026.10.24/us-ai-procurement.csv",
+          "bytes": 23176,
+          "sha256": "73538d53b45fbc1bebe2ccda80f76e685c05bcb0d8c457ac5e86f8eb13f1cdc0",
+          "records": 23
+        }
+      ]
+    },
     {
       "version": "2026.07.23",
       "releasedOn": "2026-07-23",

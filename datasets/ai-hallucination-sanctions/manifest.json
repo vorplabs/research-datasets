@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/ai-hallucination-sanctions",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, AI Hallucination Court Sanctions Tracker (as of 2026-07-19), https://vorplabs.com/ai-regulatory-updates/ai-hallucination-sanctions",
+  "citation": "Vorp Labs, AI Hallucination Court Sanctions Tracker (cited dispositions rechecked 2026-10-24; not a new-case or docket sweep), https://vorplabs.com/ai-regulatory-updates/ai-hallucination-sanctions",
   "latest": {
-    "version": "2026.07.20",
-    "releasedOn": "2026-07-20",
-    "asOf": "2026-07-19",
+    "version": "2026.10.24",
+    "releasedOn": "2026-10-24",
+    "asOf": "2026-10-24",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/ai-hallucination-sanctions/2026.07.20/ai-hallucination-sanctions.json",
-        "bytes": 23284,
-        "sha256": "90baca60dd0c4c9a813db6c2128b989851196e6f27a0e7482ea19426f0fabd03",
+        "path": "/datasets/ai-hallucination-sanctions/2026.10.24/ai-hallucination-sanctions.json",
+        "bytes": 28343,
+        "sha256": "872e8f37a881b4875b446efd8278dadc2dc0062a39821fb9f0de782363e0f8ba",
         "records": 10
       },
       {
         "format": "csv",
-        "path": "/datasets/ai-hallucination-sanctions/2026.07.20/ai-hallucination-sanctions.csv",
-        "bytes": 9533,
-        "sha256": "52b58eab11cbb710fe28196fef7b77cdb21bac9f75331361fbda09274e4a19a0",
+        "path": "/datasets/ai-hallucination-sanctions/2026.10.24/ai-hallucination-sanctions.csv",
+        "bytes": 10097,
+        "sha256": "d35336d2a99cc9e5740282b7bc27b1de0274da2d98ac31a9345ea080326477ae",
         "records": 10
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/ai-hallucination-sanctions/2026.10.24/ai-hallucination-sanctions.json",
+          "bytes": 28343,
+          "sha256": "872e8f37a881b4875b446efd8278dadc2dc0062a39821fb9f0de782363e0f8ba",
+          "records": 10
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/ai-hallucination-sanctions/2026.10.24/ai-hallucination-sanctions.csv",
+          "bytes": 10097,
+          "sha256": "d35336d2a99cc9e5740282b7bc27b1de0274da2d98ac31a9345ea080326477ae",
+          "records": 10
+        }
+      ]
+    },
+    {
+      "version": "2026.09.09",
+      "releasedOn": "2026-09-09",
+      "asOf": "2026-09-09",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/ai-hallucination-sanctions/2026.09.09/ai-hallucination-sanctions.json",
+          "bytes": 24105,
+          "sha256": "56c2974a1fbb2cdf4057261db5d830b44bcaae3ba82a835c502ef2153538b742",
+          "records": 10
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/ai-hallucination-sanctions/2026.09.09/ai-hallucination-sanctions.csv",
+          "bytes": 9616,
+          "sha256": "dfc0d2547dbcca62b918b9c1de5bcfc280a51382075322b83589877654070ef7",
+          "records": 10
+        }
+      ]
+    },
     {
       "version": "2026.07.20",
       "releasedOn": "2026-07-20",

@@ -4,30 +4,74 @@
   "canonicalPage": "https://vorplabs.com/ai-regulatory-updates/state-ag-enforcement",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "licenseLabel": "CC BY 4.0",
-  "citation": "Vorp Labs, US State AG AI Enforcement Tracker (as of 2026-07-18), https://vorplabs.com/ai-regulatory-updates/state-ag-enforcement",
+  "citation": "Vorp Labs, US State AG AI Enforcement Tracker (as of 2026-10-24), https://vorplabs.com/ai-regulatory-updates/state-ag-enforcement",
   "latest": {
-    "version": "2026.07.19",
-    "releasedOn": "2026-07-19",
-    "asOf": "2026-07-18",
+    "version": "2026.10.24",
+    "releasedOn": "2026-10-24",
+    "asOf": "2026-10-24",
     "schemaVersion": 1,
     "files": [
       {
         "format": "json",
-        "path": "/datasets/state-ag-ai-enforcement/2026.07.19/state-ag-ai-enforcement.json",
-        "bytes": 39289,
-        "sha256": "46d0ad1ed684d92fef97e70333057f6789fde0153d9b4fd80873baedefd74710",
-        "records": 9
+        "path": "/datasets/state-ag-ai-enforcement/2026.10.24/state-ag-ai-enforcement.json",
+        "bytes": 71913,
+        "sha256": "2d7cac1a1f2c494376543415bca89bc23b1b4dd5601f320341215fc6e2d4460e",
+        "records": 13
       },
       {
         "format": "csv",
-        "path": "/datasets/state-ag-ai-enforcement/2026.07.19/state-ag-ai-enforcement.csv",
-        "bytes": 12710,
-        "sha256": "7d051f56409232ab1aee66afca8db79e60b55ee7b542ca452d0ddf5f7286db6c",
-        "records": 9
+        "path": "/datasets/state-ag-ai-enforcement/2026.10.24/state-ag-ai-enforcement.csv",
+        "bytes": 21535,
+        "sha256": "09db9a134dbc69353dcc32c9ae1178a67b85cc042409390a3f47e74ef5a14e0f",
+        "records": 13
       }
     ]
   },
   "releases": [
+    {
+      "version": "2026.10.24",
+      "releasedOn": "2026-10-24",
+      "asOf": "2026-10-24",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/state-ag-ai-enforcement/2026.10.24/state-ag-ai-enforcement.json",
+          "bytes": 71913,
+          "sha256": "2d7cac1a1f2c494376543415bca89bc23b1b4dd5601f320341215fc6e2d4460e",
+          "records": 13
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/state-ag-ai-enforcement/2026.10.24/state-ag-ai-enforcement.csv",
+          "bytes": 21535,
+          "sha256": "09db9a134dbc69353dcc32c9ae1178a67b85cc042409390a3f47e74ef5a14e0f",
+          "records": 13
+        }
+      ]
+    },
+    {
+      "version": "2026.09.09",
+      "releasedOn": "2026-09-09",
+      "asOf": "2026-09-09",
+      "schemaVersion": 1,
+      "files": [
+        {
+          "format": "json",
+          "path": "/datasets/state-ag-ai-enforcement/2026.09.09/state-ag-ai-enforcement.json",
+          "bytes": 42236,
+          "sha256": "0950f89b38aa64a5d7cb7552769dee2917cea1e31c3dc681b150c566e22b8050",
+          "records": 9
+        },
+        {
+          "format": "csv",
+          "path": "/datasets/state-ag-ai-enforcement/2026.09.09/state-ag-ai-enforcement.csv",
+          "bytes": 13455,
+          "sha256": "cf6c7419a73b9f1d3aa9f2b521098a60c721d16eb4b63f60e83c7f5cb41375fb",
+          "records": 9
+        }
+      ]
+    },
     {
       "version": "2026.07.19",
       "releasedOn": "2026-07-19",
